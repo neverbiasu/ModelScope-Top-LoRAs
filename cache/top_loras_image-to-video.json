@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1796804448.069734,
+  "_cached_at": 1796824836.5633192,
   "results": [
     {
       "id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
@@ -11,7 +11,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 4981,
+      "downloads": 5009,
       "likes": 27,
       "license": "other",
       "tags_cn": [],
@@ -39,7 +39,7 @@
       "user_profile": "https://modelscope.cn/profile/2857778",
       "cover_url": "https://resources.modelscope.cn/cover-images/b1ac13b7-16eb-4472-9879-c00f1a718cd9.webp",
       "cover_local": "cache/images/image-to-video/Pika-H3-Flex.webp",
-      "downloads": 4574,
+      "downloads": 4586,
       "likes": 46,
       "license": "other",
       "tags_cn": [],
@@ -63,7 +63,7 @@
       "user_profile": "https://modelscope.cn/profile/1631750",
       "cover_url": "https://resources.modelscope.cn/cover-images/a005016e-1180-4a8c-ae99-e0d94f4ebe4c.png",
       "cover_local": "cache/images/image-to-video/LTX-2.3-Transition-LORA.png",
-      "downloads": 2305,
+      "downloads": 2307,
       "likes": 13,
       "license": "apache-2.0",
       "tags_cn": [],
@@ -87,7 +87,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 1045,
+      "downloads": 1046,
       "likes": 17,
       "license": "other",
       "tags_cn": [],
@@ -243,7 +243,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 234,
+      "downloads": 236,
       "likes": 0,
       "license": "other",
       "tags_cn": [],
@@ -356,6 +356,30 @@
       "modelscope_url": "https://modelscope.cn/valiantcat/Wan2.1-Mecha-LoRA?revision=20260617041254"
     },
     {
+      "id": "Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control",
+      "title_cn": null,
+      "title_en": "LTX-2.5-22b-LoRA-Slow-Motion-Control",
+      "author": "systemd",
+      "avatar": "https://resouces.modelscope.cn/avatar/bb3bb4a6-604f-45b1-98ff-2a8bff557f65.png",
+      "user_name": "Lightricks",
+      "user_profile": null,
+      "cover_url": null,
+      "cover_local": null,
+      "downloads": 167,
+      "likes": 0,
+      "license": "other",
+      "tags_cn": [],
+      "tags_en": [],
+      "base_models": [
+        "Lightricks/LTX-2.5"
+      ],
+      "stable_diffusion_version": "",
+      "trigger_words": null,
+      "vision_foundation": "",
+      "updated_at": "2026-09-18T18:31:00Z",
+      "modelscope_url": "https://modelscope.cn/Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control"
+    },
+    {
       "id": "AI-ModelScope/Wan2.1-Mecha-LoRA",
       "title_cn": "AI-ModelScope/Wan2.1-Mecha-LoRA",
       "title_en": "Wan2.1-Mecha-LoRA",
@@ -379,30 +403,6 @@
       "vision_foundation": "WAN_VIDEO_2_2_I2V_A_14_B",
       "updated_at": "2026-06-16T23:09:02Z",
       "modelscope_url": "https://modelscope.cn/AI-ModelScope/Wan2.1-Mecha-LoRA?revision=20260617070858"
-    },
-    {
-      "id": "Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control",
-      "title_cn": null,
-      "title_en": "LTX-2.5-22b-LoRA-Slow-Motion-Control",
-      "author": "systemd",
-      "avatar": "https://resouces.modelscope.cn/avatar/bb3bb4a6-604f-45b1-98ff-2a8bff557f65.png",
-      "user_name": "Lightricks",
-      "user_profile": null,
-      "cover_url": null,
-      "cover_local": null,
-      "downloads": 166,
-      "likes": 0,
-      "license": "other",
-      "tags_cn": [],
-      "tags_en": [],
-      "base_models": [
-        "Lightricks/LTX-2.5"
-      ],
-      "stable_diffusion_version": "",
-      "trigger_words": null,
-      "vision_foundation": "",
-      "updated_at": "2026-09-18T18:31:00Z",
-      "modelscope_url": "https://modelscope.cn/Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control"
     },
     {
       "id": "lovis93/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V",
