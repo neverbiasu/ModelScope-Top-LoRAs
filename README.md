@@ -766,6 +766,8 @@ This repository provides a small pipeline and a read-only Gradio UI that builds 
 
 
 
+
+
 ## 📊 Daily Statistics
 
 ![Daily Stats](docs/daily_stats.png)
@@ -777,9 +779,9 @@ This repository provides a small pipeline and a read-only Gradio UI that builds 
 
 | # | Cover | Model | Author | Downloads | Likes |
 | --- | --- | --- | --- | --- | --- |
-| 1 | ![qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://resources.modelscope.cn/cover-images/2017d99c-99a0-4946-bdfe-99efec57f923.jpg) | [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://modelscope.cn/LAAASSS/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors?revision=20260820113805) | LAAASSS | 149,313 | 102 |
-| 2 | ![FLUX_xiao_hong_shu_ji_zhi_zhen_shi_V2](https://www.modelscope.cn/models/yiwanji/FLUX_xiao_hong_shu_ji_zhi_zhen_shi_V2/resolve/master/_cover_images_/ee17cac0-5da3-4adc-a052-7d3b187b3609.png) | [FLUX_xiao_hong_shu_ji_zhi_zhen_shi_V2](https://modelscope.cn/yiwanji/FLUX_xiao_hong_shu_ji_zhi_zhen_shi_V2?revision=v1.0) | yiwanji | 64,449 | 362 |
-| 3 | ![krea2-Cc-TM-GreatFigure](https://resources.modelscope.cn/cover-images/25b1873e-d709-427d-879c-0d614a1b8e04.png) | [krea2-Cc-TM-GreatFigure](https://modelscope.cn/yan303145427/krea2-Cc-TM-GreatFigure?revision=20260716203342) | yan303145427 | 10,713 | 456 |
+| 1 | ![qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://resources.modelscope.cn/cover-images/2017d99c-99a0-4946-bdfe-99efec57f923.jpg) | [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://modelscope.cn/LAAASSS/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors?revision=20260820113805) | LAAASSS | 150,415 | 102 |
+| 2 | ![krea2-Cc-TM-GreatFigure](https://resources.modelscope.cn/cover-images/25b1873e-d709-427d-879c-0d614a1b8e04.png) | [krea2-Cc-TM-GreatFigure](https://modelscope.cn/yan303145427/krea2-Cc-TM-GreatFigure?revision=20260716203342) | yan303145427 | 10,757 | 458 |
+| 3 | ![ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0](https://resources.modelscope.cn/cover-images/96d19866-07d0-4633-86e7-d9dddcb52ec5.png) | [ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0](https://modelscope.cn/laonansheng/ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0?revision=20260112011159) | laonansheng | 7,106 | 128 |
 
 
 ## Quick start
