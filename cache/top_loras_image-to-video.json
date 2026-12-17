@@ -1,6 +1,30 @@
 {
-  "_cached_at": 1797426167.2003627,
+  "_cached_at": 1797479218.5334513,
   "results": [
+    {
+      "id": "Pika-Labs/Pika-H3-Flex",
+      "title_cn": "Pika-Labs/Pika-H3-Flex",
+      "title_en": "Pika-H3-Flex",
+      "author": "systemd",
+      "avatar": "https://resources.modelscope.cn/avatar/46781749-339b-444e-8fd6-a25f9a345cb8.webp",
+      "user_name": "Pika-Labs",
+      "user_profile": "https://modelscope.cn/profile/2857778",
+      "cover_url": "https://resources.modelscope.cn/cover-images/b1ac13b7-16eb-4472-9879-c00f1a718cd9.webp",
+      "cover_local": "cache/images/image-to-video/Pika-H3-Flex.webp",
+      "downloads": 10211,
+      "likes": 50,
+      "license": "other",
+      "tags_cn": [],
+      "tags_en": [],
+      "base_models": [
+        "MiniMaxAI/MiniMax-H3"
+      ],
+      "stable_diffusion_version": "MINIMAX_H3",
+      "trigger_words": null,
+      "vision_foundation": "MINIMAX_H3",
+      "updated_at": "2026-11-08T14:44:21Z",
+      "modelscope_url": "https://modelscope.cn/Pika-Labs/Pika-H3-Flex?revision=20261103105737"
+    },
     {
       "id": "Pika-Labs/Pika-H3-Flex-Turbo-LoRA",
       "title_cn": null,
@@ -11,8 +35,8 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 5852,
-      "likes": 31,
+      "downloads": 5912,
+      "likes": 32,
       "license": "other",
       "tags_cn": [],
       "tags_en": [],
@@ -30,30 +54,6 @@
       "modelscope_url": "https://modelscope.cn/Pika-Labs/Pika-H3-Flex-Turbo-LoRA"
     },
     {
-      "id": "Pika-Labs/Pika-H3-Flex",
-      "title_cn": "Pika-Labs/Pika-H3-Flex",
-      "title_en": "Pika-H3-Flex",
-      "author": "systemd",
-      "avatar": "https://resources.modelscope.cn/avatar/46781749-339b-444e-8fd6-a25f9a345cb8.webp",
-      "user_name": "Pika-Labs",
-      "user_profile": "https://modelscope.cn/profile/2857778",
-      "cover_url": "https://resources.modelscope.cn/cover-images/b1ac13b7-16eb-4472-9879-c00f1a718cd9.webp",
-      "cover_local": "cache/images/image-to-video/Pika-H3-Flex.webp",
-      "downloads": 5069,
-      "likes": 50,
-      "license": "other",
-      "tags_cn": [],
-      "tags_en": [],
-      "base_models": [
-        "MiniMaxAI/MiniMax-H3"
-      ],
-      "stable_diffusion_version": "MINIMAX_H3",
-      "trigger_words": null,
-      "vision_foundation": "MINIMAX_H3",
-      "updated_at": "2026-11-08T14:44:21Z",
-      "modelscope_url": "https://modelscope.cn/Pika-Labs/Pika-H3-Flex?revision=20261103105737"
-    },
-    {
       "id": "valiantcat/LTX-2.3-Transition-LORA",
       "title_cn": "valiantcat/LTX-2.3-Transition-LORA",
       "title_en": "LTX-2.3-Transition-LORA",
@@ -63,7 +63,7 @@
       "user_profile": "https://modelscope.cn/profile/1631750",
       "cover_url": "https://resources.modelscope.cn/cover-images/a005016e-1180-4a8c-ae99-e0d94f4ebe4c.png",
       "cover_local": "cache/images/image-to-video/LTX-2.3-Transition-LORA.png",
-      "downloads": 2322,
+      "downloads": 2327,
       "likes": 13,
       "license": "apache-2.0",
       "tags_cn": [],
@@ -87,7 +87,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 1120,
+      "downloads": 1123,
       "likes": 18,
       "license": "other",
       "tags_cn": [],
@@ -111,7 +111,7 @@
       "user_profile": "https://modelscope.cn/profile/1511383",
       "cover_url": "https://resources.modelscope.cn/cover-images/66bdc00f-2626-4eed-b9f5-778cea1d5a82.png",
       "cover_local": "cache/images/image-to-video/BFS-Best-Face-Swap-Video.png",
-      "downloads": 1067,
+      "downloads": 1068,
       "likes": 2,
       "license": "other",
       "tags_cn": [],
@@ -160,7 +160,7 @@
       "user_profile": "https://modelscope.cn/profile/76061",
       "cover_url": "https://resources.modelscope.cn/cover-images/32db9d82-e3b5-45c1-a22d-79fef55428c2.png",
       "cover_local": "cache/images/image-to-video/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V.png",
-      "downloads": 391,
+      "downloads": 393,
       "likes": 1,
       "license": "apache-2.0",
       "tags_cn": [],
@@ -218,7 +218,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 277,
+      "downloads": 295,
       "likes": 0,
       "license": "other",
       "tags_cn": [],
@@ -242,7 +242,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 248,
+      "downloads": 249,
       "likes": 1,
       "license": "other",
       "tags_cn": [],
@@ -291,7 +291,7 @@
       "user_profile": "https://modelscope.cn/profile/1228295",
       "cover_url": "https://resources.modelscope.cn/cover-images/86732401-2848-42d3-9776-efa8e4b79d5d.jpeg",
       "cover_local": "cache/images/image-to-video/LTX-2.3-22b-LoRA-Cinemagraph.jpeg",
-      "downloads": 228,
+      "downloads": 229,
       "likes": 0,
       "license": "other",
       "tags_cn": [],
@@ -304,6 +304,30 @@
       "vision_foundation": "LTX_VIDEO",
       "updated_at": "2026-11-26T16:00:44Z",
       "modelscope_url": "https://modelscope.cn/Lightricks/LTX-2.3-22b-LoRA-Cinemagraph?revision=20260710102508"
+    },
+    {
+      "id": "Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control",
+      "title_cn": null,
+      "title_en": "LTX-2.5-22b-LoRA-Slow-Motion-Control",
+      "author": "systemd",
+      "avatar": "https://resouces.modelscope.cn/avatar/bb3bb4a6-604f-45b1-98ff-2a8bff557f65.png",
+      "user_name": "Lightricks",
+      "user_profile": null,
+      "cover_url": null,
+      "cover_local": null,
+      "downloads": 217,
+      "likes": 0,
+      "license": "other",
+      "tags_cn": [],
+      "tags_en": [],
+      "base_models": [
+        "Lightricks/LTX-2.5"
+      ],
+      "stable_diffusion_version": "",
+      "trigger_words": null,
+      "vision_foundation": "",
+      "updated_at": "2026-09-18T18:31:00Z",
+      "modelscope_url": "https://modelscope.cn/Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control"
     },
     {
       "id": "AI-ModelScope/Wan2.1-Divine-Power-LoRA",
@@ -331,30 +355,6 @@
       "modelscope_url": "https://modelscope.cn/AI-ModelScope/Wan2.1-Divine-Power-LoRA?revision=20260616225626"
     },
     {
-      "id": "Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control",
-      "title_cn": null,
-      "title_en": "LTX-2.5-22b-LoRA-Slow-Motion-Control",
-      "author": "systemd",
-      "avatar": "https://resouces.modelscope.cn/avatar/bb3bb4a6-604f-45b1-98ff-2a8bff557f65.png",
-      "user_name": "Lightricks",
-      "user_profile": null,
-      "cover_url": null,
-      "cover_local": null,
-      "downloads": 204,
-      "likes": 0,
-      "license": "other",
-      "tags_cn": [],
-      "tags_en": [],
-      "base_models": [
-        "Lightricks/LTX-2.5"
-      ],
-      "stable_diffusion_version": "",
-      "trigger_words": null,
-      "vision_foundation": "",
-      "updated_at": "2026-09-18T18:31:00Z",
-      "modelscope_url": "https://modelscope.cn/Lightricks/LTX-2.5-22b-LoRA-Slow-Motion-Control"
-    },
-    {
       "id": "AI-ModelScope/Wan2.1-Mecha-LoRA",
       "title_cn": "AI-ModelScope/Wan2.1-Mecha-LoRA",
       "title_en": "Wan2.1-Mecha-LoRA",
@@ -364,7 +364,7 @@
       "user_profile": "https://modelscope.cn/profile/76061",
       "cover_url": "https://resources.modelscope.cn/cover-images/8a892860-ef11-416c-9cc3-4e7f96aa1bf6.jpeg",
       "cover_local": "cache/images/image-to-video/Wan2.1-Mecha-LoRA.jpeg",
-      "downloads": 179,
+      "downloads": 180,
       "likes": 0,
       "license": "apache-2.0",
       "tags_cn": [],
@@ -453,30 +453,6 @@
       "modelscope_url": "https://modelscope.cn/lovis93/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V?revision=20260616235230"
     },
     {
-      "id": "kandinskylab/Kandinsky-5.0-I2V-Pro-LoRa-Arc-right",
-      "title_cn": null,
-      "title_en": "Kandinsky-5.0-I2V-Pro-LoRa-Arc-right",
-      "author": "systemd",
-      "avatar": "https://resources.modelscope.cn/avatar/352385d0-9656-46c1-a50f-8e47a98336dd.webp",
-      "user_name": "kandinskylab",
-      "user_profile": null,
-      "cover_url": null,
-      "cover_local": null,
-      "downloads": 132,
-      "likes": 0,
-      "license": "mit",
-      "tags_cn": [],
-      "tags_en": [],
-      "base_models": [
-        "kandinskylab/Kandinsky-5.0-I2V-Pro-sft-5s"
-      ],
-      "stable_diffusion_version": "",
-      "trigger_words": null,
-      "vision_foundation": "",
-      "updated_at": "2025-11-26T20:37:11Z",
-      "modelscope_url": "https://modelscope.cn/kandinskylab/Kandinsky-5.0-I2V-Pro-LoRa-Arc-right"
-    },
-    {
       "id": "AI-ModelScope/LTX-2.3-Transition-LORA",
       "title_cn": "AI-ModelScope/LTX-2.3-Transition-LORA",
       "title_en": "LTX-2.3-Transition-LORA",
@@ -499,6 +475,30 @@
       "vision_foundation": "LTX_VIDEO",
       "updated_at": "2026-07-20T05:13:28Z",
       "modelscope_url": "https://modelscope.cn/AI-ModelScope/LTX-2.3-Transition-LORA?revision=20260720131307"
+    },
+    {
+      "id": "valiantcat/wan21_i2v_480P_smoke_change_clothes_lora",
+      "title_cn": null,
+      "title_en": "wan21_i2v_480P_smoke_change_clothes_lora",
+      "author": "Cherrytest",
+      "avatar": "https://resources.modelscope.cn/avatar/organization-default-avatar.png",
+      "user_name": "valiantcat",
+      "user_profile": null,
+      "cover_url": null,
+      "cover_local": null,
+      "downloads": 121,
+      "likes": 1,
+      "license": "apache-2.0",
+      "tags_cn": [],
+      "tags_en": [],
+      "base_models": [
+        "Wan-AI/Wan2.1-I2V-14B-480P"
+      ],
+      "stable_diffusion_version": "",
+      "trigger_words": null,
+      "vision_foundation": "",
+      "updated_at": "2025-09-05T06:07:06Z",
+      "modelscope_url": "https://modelscope.cn/valiantcat/wan21_i2v_480P_smoke_change_clothes_lora"
     }
   ]
 }
