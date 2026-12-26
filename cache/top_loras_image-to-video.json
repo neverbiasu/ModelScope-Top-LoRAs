@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1798256483.603916,
+  "_cached_at": 1798272016.2699099,
   "results": [
     {
       "id": "Pika-Labs/Pika-H3-Flex",
@@ -11,7 +11,7 @@
       "user_profile": "https://modelscope.cn/profile/2857778",
       "cover_url": "https://resources.modelscope.cn/cover-images/b1ac13b7-16eb-4472-9879-c00f1a718cd9.webp",
       "cover_local": "cache/images/image-to-video/Pika-H3-Flex.webp",
-      "downloads": 10993,
+      "downloads": 11002,
       "likes": 57,
       "license": "other",
       "tags_cn": [],
@@ -35,7 +35,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 7264,
+      "downloads": 7293,
       "likes": 36,
       "license": "other",
       "tags_cn": [],
@@ -87,7 +87,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 1259,
+      "downloads": 1262,
       "likes": 18,
       "license": "other",
       "tags_cn": [],
@@ -111,7 +111,7 @@
       "user_profile": "https://modelscope.cn/profile/1511383",
       "cover_url": "https://resources.modelscope.cn/cover-images/66bdc00f-2626-4eed-b9f5-778cea1d5a82.png",
       "cover_local": "cache/images/image-to-video/BFS-Best-Face-Swap-Video.png",
-      "downloads": 1172,
+      "downloads": 1180,
       "likes": 2,
       "license": "other",
       "tags_cn": [],
@@ -218,7 +218,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 350,
+      "downloads": 353,
       "likes": 0,
       "license": "other",
       "tags_cn": [],
@@ -266,7 +266,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 249,
+      "downloads": 251,
       "likes": 0,
       "license": "other",
       "tags_cn": [],
@@ -330,6 +330,30 @@
       "modelscope_url": "https://modelscope.cn/Lightricks/LTX-2.3-22b-LoRA-Cinemagraph?revision=20260710102508"
     },
     {
+      "id": "taobao-content-ai/MiniMax-H3-PTD-RefAsymOPD-LoRAs",
+      "title_cn": null,
+      "title_en": "MiniMax-H3-PTD-RefAsymOPD-LoRAs",
+      "author": "systemd",
+      "avatar": "https://resources.modelscope.cn/avatar/organization-default-avatar.png",
+      "user_name": "taobao-content-ai",
+      "user_profile": null,
+      "cover_url": null,
+      "cover_local": null,
+      "downloads": 218,
+      "likes": 0,
+      "license": "other",
+      "tags_cn": [],
+      "tags_en": [],
+      "base_models": [
+        "MiniMaxAI/MiniMax-H3"
+      ],
+      "stable_diffusion_version": "",
+      "trigger_words": null,
+      "vision_foundation": "",
+      "updated_at": "2026-10-26T17:07:08Z",
+      "modelscope_url": "https://modelscope.cn/taobao-content-ai/MiniMax-H3-PTD-RefAsymOPD-LoRAs"
+    },
+    {
       "id": "AI-ModelScope/Wan2.1-Divine-Power-LoRA",
       "title_cn": "AI-ModelScope/Wan2.1-Divine-Power-LoRA",
       "title_en": "Wan2.1-Divine-Power-LoRA",
@@ -353,30 +377,6 @@
       "vision_foundation": "WAN_VIDEO_2_2_I2V_A_14_B",
       "updated_at": "2026-06-16T14:56:34Z",
       "modelscope_url": "https://modelscope.cn/AI-ModelScope/Wan2.1-Divine-Power-LoRA?revision=20260616225626"
-    },
-    {
-      "id": "taobao-content-ai/MiniMax-H3-PTD-RefAsymOPD-LoRAs",
-      "title_cn": null,
-      "title_en": "MiniMax-H3-PTD-RefAsymOPD-LoRAs",
-      "author": "systemd",
-      "avatar": "https://resources.modelscope.cn/avatar/organization-default-avatar.png",
-      "user_name": "taobao-content-ai",
-      "user_profile": null,
-      "cover_url": null,
-      "cover_local": null,
-      "downloads": 212,
-      "likes": 0,
-      "license": "other",
-      "tags_cn": [],
-      "tags_en": [],
-      "base_models": [
-        "MiniMaxAI/MiniMax-H3"
-      ],
-      "stable_diffusion_version": "",
-      "trigger_words": null,
-      "vision_foundation": "",
-      "updated_at": "2026-10-26T17:07:08Z",
-      "modelscope_url": "https://modelscope.cn/taobao-content-ai/MiniMax-H3-PTD-RefAsymOPD-LoRAs"
     },
     {
       "id": "AI-ModelScope/Wan2.1-Mecha-LoRA",
