@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1798358439.4592826,
+  "_cached_at": 1798429526.044765,
   "results": [
     {
       "id": "LAAASSS/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors",
@@ -11,8 +11,8 @@
       "user_profile": "https://modelscope.cn/profile/1161446",
       "cover_url": "https://resources.modelscope.cn/cover-images/2017d99c-99a0-4946-bdfe-99efec57f923.jpg",
       "cover_local": "cache/images/text-to-image-synthesis/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors.jpg",
-      "downloads": 178975,
-      "likes": 115,
+      "downloads": 181035,
+      "likes": 116,
       "license": "Apache License 2.0",
       "tags_cn": [],
       "tags_en": [],
@@ -35,7 +35,7 @@
       "user_profile": "https://modelscope.cn/profile/527727",
       "cover_url": "https://www.modelscope.cn/models/yiwanji/FLUX_xiao_hong_shu_ji_zhi_zhen_shi_V2/resolve/master/_cover_images_/ee17cac0-5da3-4adc-a052-7d3b187b3609.png",
       "cover_local": "cache/images/text-to-image-synthesis/FLUX_xiao_hong_shu_ji_zhi_zhen_shi_V2.png",
-      "downloads": 64520,
+      "downloads": 64525,
       "likes": 369,
       "license": "Apache License 2.0",
       "tags_cn": [
@@ -67,7 +67,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 48927,
+      "downloads": 49486,
       "likes": 87,
       "license": "Apache License 2.0",
       "tags_cn": [],
@@ -78,7 +78,7 @@
       "stable_diffusion_version": "",
       "trigger_words": null,
       "vision_foundation": "",
-      "updated_at": "2026-12-27T00:53:33Z",
+      "updated_at": "2026-12-27T23:02:03Z",
       "modelscope_url": "https://modelscope.cn/gordonz/Excellent-Loras-for-MossImage"
     },
     {
@@ -91,8 +91,8 @@
       "user_profile": "https://modelscope.cn/profile/1927256",
       "cover_url": "https://resources.modelscope.cn/cover-images/25b1873e-d709-427d-879c-0d614a1b8e04.png",
       "cover_local": "cache/images/text-to-image-synthesis/krea2-Cc-TM-GreatFigure.png",
-      "downloads": 11604,
-      "likes": 531,
+      "downloads": 11681,
+      "likes": 543,
       "license": "Apache License 2.0",
       "tags_cn": [
         "写实摄影",
@@ -123,8 +123,8 @@
       "user_profile": "https://modelscope.cn/profile/1927256",
       "cover_url": "https://resources.modelscope.cn/cover-images/a96ea282-4f91-4ac9-83f6-ec7cec9f29e6.png",
       "cover_local": "cache/images/text-to-image-synthesis/krea2-Cc-MJ-FilterStyle.png",
-      "downloads": 7305,
-      "likes": 251,
+      "downloads": 7367,
+      "likes": 255,
       "license": "Apache License 2.0",
       "tags_cn": [
         "风景",
@@ -146,38 +146,6 @@
       "modelscope_url": "https://modelscope.cn/yan303145427/krea2-Cc-MJ-FilterStyle?revision=20260707125032"
     },
     {
-      "id": "laonansheng/ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0",
-      "title_cn": "软情-造相Z-Turbo",
-      "title_en": "ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0",
-      "author": "laonansheng",
-      "avatar": "https://img.alicdn.com/imgextra/i1/O1CN01yhHrHg1Pdl3UKPhGc_!!6000000001864-2-tps-88-88.png",
-      "user_name": "laonansheng",
-      "user_profile": "https://modelscope.cn/profile/1478898",
-      "cover_url": "https://resources.modelscope.cn/cover-images/96d19866-07d0-4633-86e7-d9dddcb52ec5.png",
-      "cover_local": "cache/images/text-to-image-synthesis/ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0.png",
-      "downloads": 7278,
-      "likes": 149,
-      "license": "Apache License 2.0",
-      "tags_cn": [
-        "扁平抽象",
-        "其他功能"
-      ],
-      "tags_en": [
-        "Flat Abstraction",
-        "Other Functions"
-      ],
-      "base_models": [
-        "Tongyi-MAI/Z-Image-Turbo"
-      ],
-      "stable_diffusion_version": "Z_IMAGE_TURBO",
-      "trigger_words": [
-        ""
-      ],
-      "vision_foundation": "Z_IMAGE_TURBO",
-      "updated_at": "2026-01-11T17:12:06Z",
-      "modelscope_url": "https://modelscope.cn/laonansheng/ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0?revision=20260112011159"
-    },
-    {
       "id": "yan303145427/krea2-CcFQWZ-Portrait",
       "title_cn": "krea2-Cc风情万种",
       "title_en": "krea2-CcFQWZ-Portrait",
@@ -187,8 +155,8 @@
       "user_profile": "https://modelscope.cn/profile/1927256",
       "cover_url": "https://resources.modelscope.cn/cover-images/41bdf904-2add-428f-a1e1-83c6116a5b33.png",
       "cover_local": "cache/images/text-to-image-synthesis/krea2-CcFQWZ-Portrait.png",
-      "downloads": 7233,
-      "likes": 304,
+      "downloads": 7297,
+      "likes": 314,
       "license": "Apache License 2.0",
       "tags_cn": [
         "写实摄影",
@@ -210,6 +178,38 @@
       "modelscope_url": "https://modelscope.cn/yan303145427/krea2-CcFQWZ-Portrait?revision=20260707124329"
     },
     {
+      "id": "laonansheng/ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0",
+      "title_cn": "软情-造相Z-Turbo",
+      "title_en": "ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0",
+      "author": "laonansheng",
+      "avatar": "https://img.alicdn.com/imgextra/i1/O1CN01yhHrHg1Pdl3UKPhGc_!!6000000001864-2-tps-88-88.png",
+      "user_name": "laonansheng",
+      "user_profile": "https://modelscope.cn/profile/1478898",
+      "cover_url": "https://resources.modelscope.cn/cover-images/96d19866-07d0-4633-86e7-d9dddcb52ec5.png",
+      "cover_local": "cache/images/text-to-image-synthesis/ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0.png",
+      "downloads": 7290,
+      "likes": 151,
+      "license": "Apache License 2.0",
+      "tags_cn": [
+        "扁平抽象",
+        "其他功能"
+      ],
+      "tags_en": [
+        "Flat Abstraction",
+        "Other Functions"
+      ],
+      "base_models": [
+        "Tongyi-MAI/Z-Image-Turbo"
+      ],
+      "stable_diffusion_version": "Z_IMAGE_TURBO",
+      "trigger_words": [
+        ""
+      ],
+      "vision_foundation": "Z_IMAGE_TURBO",
+      "updated_at": "2026-01-11T17:12:06Z",
+      "modelscope_url": "https://modelscope.cn/laonansheng/ruanqing-Z-Image-Turbo-Tongyi-MAI-v1.0?revision=20260112011159"
+    },
+    {
       "id": "yan303145427/krea2-Cc-FQWZ-ArtStyle",
       "title_cn": "krea2-Cc风情万种-风格",
       "title_en": "krea2-Cc-FQWZ-ArtStyle",
@@ -219,8 +219,8 @@
       "user_profile": "https://modelscope.cn/profile/1927256",
       "cover_url": "https://resources.modelscope.cn/cover-images/9affefb2-ce60-4c40-ba04-c943ea744bf8.png",
       "cover_local": "cache/images/text-to-image-synthesis/krea2-Cc-FQWZ-ArtStyle.png",
-      "downloads": 7198,
-      "likes": 279,
+      "downloads": 7233,
+      "likes": 282,
       "license": "Apache License 2.0",
       "tags_cn": [
         "写实摄影",
@@ -251,7 +251,7 @@
       "user_profile": "https://modelscope.cn/profile/1478898",
       "cover_url": "https://resources.modelscope.cn/cover-images/e8bdd176-a875-42ad-ba9a-df78d7af1688.png",
       "cover_local": "cache/images/text-to-image-synthesis/meixiong-niannian-Z-Image-Turbo-Tongyi-MAI-v1.0.png",
-      "downloads": 6453,
+      "downloads": 6535,
       "likes": 128,
       "license": "Apache License 2.0",
       "tags_cn": [
@@ -285,7 +285,7 @@
       "user_profile": "https://modelscope.cn/profile/1478898",
       "cover_url": "https://resources.modelscope.cn/cover-images/47272226-b386-48a9-bd46-2351380cbb78.png",
       "cover_local": "cache/images/text-to-image-synthesis/naixi-girl-Z-Image-Turbo-Tongyi-MAI-v1.0.png",
-      "downloads": 5994,
+      "downloads": 6020,
       "likes": 96,
       "license": "Apache License 2.0",
       "tags_cn": [
@@ -315,8 +315,8 @@
       "user_profile": "https://modelscope.cn/profile/1927256",
       "cover_url": "https://resources.modelscope.cn/cover-images/707939f5-70d1-4f82-a7d8-1ab47cf610b7.png",
       "cover_local": "cache/images/text-to-image-synthesis/krea2-Cc-FY-portrait.png",
-      "downloads": 4360,
-      "likes": 203,
+      "downloads": 4384,
+      "likes": 204,
       "license": "Apache License 2.0",
       "tags_cn": [
         "写实摄影",
@@ -347,8 +347,8 @@
       "user_profile": "https://modelscope.cn/profile/1927256",
       "cover_url": "https://resources.modelscope.cn/cover-images/3403b54b-095f-49dc-bda2-b4b5da0b45c3.png",
       "cover_local": "cache/images/text-to-image-synthesis/krea2-Cc-Ins-portrait.png",
-      "downloads": 3747,
-      "likes": 153,
+      "downloads": 3780,
+      "likes": 157,
       "license": "Apache License 2.0",
       "tags_cn": [
         "写实摄影",
@@ -379,8 +379,8 @@
       "user_profile": "https://modelscope.cn/profile/2164860",
       "cover_url": "https://resources.modelscope.cn/cover-images/441cd86c-01d2-4a25-a6c3-952cd574992f.jpeg",
       "cover_local": "cache/images/text-to-image-synthesis/Krea_2_in_real_krea2.jpeg",
-      "downloads": 3052,
-      "likes": 92,
+      "downloads": 3212,
+      "likes": 97,
       "license": "Apache License 2.0",
       "tags_cn": [],
       "tags_en": [],
@@ -403,8 +403,8 @@
       "user_profile": "https://modelscope.cn/profile/1637748",
       "cover_url": "https://resources.modelscope.cn/cover-images/6460f939-af1e-45a0-98b2-75d4a96879e1.png",
       "cover_local": "cache/images/text-to-image-synthesis/Krea-2-Turbo-BSSN.png",
-      "downloads": 2975,
-      "likes": 163,
+      "downloads": 2989,
+      "likes": 166,
       "license": "Apache License 2.0",
       "tags_cn": [],
       "tags_en": [],
@@ -429,8 +429,8 @@
       "user_profile": "https://modelscope.cn/profile/1637748",
       "cover_url": "https://resources.modelscope.cn/cover-images/437f3edb-9089-4c15-aa49-8aed176763a1.png",
       "cover_local": "cache/images/text-to-image-synthesis/Krea-2-Turbo-SF-SNZX.png",
-      "downloads": 2600,
-      "likes": 113,
+      "downloads": 2608,
+      "likes": 115,
       "license": "Apache License 2.0",
       "tags_cn": [],
       "tags_en": [],
@@ -455,8 +455,8 @@
       "user_profile": "https://modelscope.cn/profile/940551",
       "cover_url": "https://resources.modelscope.cn/cover-images/0c4506b3-1796-4d07-96b5-c53580b41125.png",
       "cover_local": "cache/images/text-to-image-synthesis/allin-baitai1-krea2-turbo.png",
-      "downloads": 2576,
-      "likes": 143,
+      "downloads": 2580,
+      "likes": 144,
       "license": "Apache License 2.0",
       "tags_cn": [],
       "tags_en": [],
@@ -481,8 +481,8 @@
       "user_profile": "https://modelscope.cn/profile/1572166",
       "cover_url": "https://resources.modelscope.cn/cover-images/045aa28f-9d3b-40ee-b44c-6ed048e5115f.png",
       "cover_local": "cache/images/text-to-image-synthesis/Krea2_Fine_Art_Portraiture.png",
-      "downloads": 2449,
-      "likes": 100,
+      "downloads": 2472,
+      "likes": 101,
       "license": "Apache License 2.0",
       "tags_cn": [],
       "tags_en": [],
@@ -507,8 +507,8 @@
       "user_profile": "https://modelscope.cn/profile/1572166",
       "cover_url": "https://resources.modelscope.cn/cover-images/753f19b4-ee56-492e-b9d6-932f5c9d1497.jpg",
       "cover_local": "cache/images/text-to-image-synthesis/Krea2_Character_Design_4-View_V1.jpg",
-      "downloads": 2408,
-      "likes": 119,
+      "downloads": 2434,
+      "likes": 122,
       "license": "Apache License 2.0",
       "tags_cn": [
         "写实摄影",
@@ -546,8 +546,8 @@
       "user_profile": "https://modelscope.cn/profile/2140074",
       "cover_url": "https://resources.modelscope.cn/cover-images/027ba752-e344-4038-82c4-4f401acf9390.png",
       "cover_local": "cache/images/text-to-image-synthesis/stockings_Krea2_lora.png",
-      "downloads": 2294,
-      "likes": 101,
+      "downloads": 2303,
+      "likes": 102,
       "license": "Apache License 2.0",
       "tags_cn": [],
       "tags_en": [],
@@ -572,8 +572,8 @@
       "user_profile": "https://modelscope.cn/profile/1572166",
       "cover_url": "https://resources.modelscope.cn/cover-images/594174f0-efca-40cc-9682-10e3100d9345.png",
       "cover_local": "cache/images/text-to-image-synthesis/Krea2_CyberStructure_Isometric.png",
-      "downloads": 2035,
-      "likes": 95,
+      "downloads": 2044,
+      "likes": 96,
       "license": "Apache License 2.0",
       "tags_cn": [
         "画风加强",
