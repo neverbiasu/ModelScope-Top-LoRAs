@@ -1,5 +1,5 @@
 {
-  "_cached_at": 1798707083.5418875,
+  "_cached_at": 1798777634.1994328,
   "results": [
     {
       "id": "Pika-Labs/Pika-H3-Flex",
@@ -11,7 +11,7 @@
       "user_profile": "https://modelscope.cn/profile/2857778",
       "cover_url": "https://resources.modelscope.cn/cover-images/b1ac13b7-16eb-4472-9879-c00f1a718cd9.webp",
       "cover_local": "cache/images/image-to-video/Pika-H3-Flex.webp",
-      "downloads": 11562,
+      "downloads": 11641,
       "likes": 66,
       "license": "other",
       "tags_cn": [
@@ -41,7 +41,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 8156,
+      "downloads": 8242,
       "likes": 43,
       "license": "other",
       "tags_cn": [],
@@ -69,11 +69,17 @@
       "user_profile": "https://modelscope.cn/profile/1631750",
       "cover_url": "https://resources.modelscope.cn/cover-images/a005016e-1180-4a8c-ae99-e0d94f4ebe4c.png",
       "cover_local": "cache/images/image-to-video/LTX-2.3-Transition-LORA.png",
-      "downloads": 2367,
+      "downloads": 2373,
       "likes": 13,
       "license": "apache-2.0",
-      "tags_cn": [],
-      "tags_en": [],
+      "tags_cn": [
+        "logo图标",
+        "扁平抽象"
+      ],
+      "tags_en": [
+        "Logo",
+        "Flat Abstraction"
+      ],
       "base_models": [
         "Lightricks/LTX-2.3"
       ],
@@ -93,7 +99,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 1333,
+      "downloads": 1342,
       "likes": 19,
       "license": "other",
       "tags_cn": [],
@@ -117,11 +123,17 @@
       "user_profile": "https://modelscope.cn/profile/1511383",
       "cover_url": "https://resources.modelscope.cn/cover-images/66bdc00f-2626-4eed-b9f5-778cea1d5a82.png",
       "cover_local": "cache/images/image-to-video/BFS-Best-Face-Swap-Video.png",
-      "downloads": 1221,
+      "downloads": 1223,
       "likes": 2,
       "license": "other",
-      "tags_cn": [],
-      "tags_en": [],
+      "tags_cn": [
+        "logo图标",
+        "扁平抽象"
+      ],
+      "tags_en": [
+        "Logo",
+        "Flat Abstraction"
+      ],
       "base_models": [
         "Lightricks/LTX-2.3",
         "Lightricks/LTX-2.5"
@@ -142,11 +154,17 @@
       "user_profile": "https://modelscope.cn/profile/2316490",
       "cover_url": "https://resources.modelscope.cn/cover-images/bf7ba518-e0cb-4cb9-adcc-21344994dbe7.png",
       "cover_local": "cache/images/image-to-video/LTX-2.3-Transition-LORA.png",
-      "downloads": 734,
+      "downloads": 741,
       "likes": 1,
       "license": "apache-2.0",
-      "tags_cn": [],
-      "tags_en": [],
+      "tags_cn": [
+        "logo图标",
+        "扁平抽象"
+      ],
+      "tags_en": [
+        "Logo",
+        "Flat Abstraction"
+      ],
       "base_models": [
         "Lightricks/LTX-2.3"
       ],
@@ -166,7 +184,7 @@
       "user_profile": "https://modelscope.cn/profile/76061",
       "cover_url": "https://resources.modelscope.cn/cover-images/32db9d82-e3b5-45c1-a22d-79fef55428c2.png",
       "cover_local": "cache/images/image-to-video/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V.png",
-      "downloads": 404,
+      "downloads": 412,
       "likes": 1,
       "license": "apache-2.0",
       "tags_cn": [],
@@ -190,7 +208,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 394,
+      "downloads": 407,
       "likes": 0,
       "license": "other",
       "tags_cn": [],
@@ -214,7 +232,7 @@
       "user_profile": "https://modelscope.cn/profile/966199",
       "cover_url": "https://resources.modelscope.cn/cover-videos/63de9e71-4756-4c6f-b23d-3545f9ce28a1.mp4",
       "cover_local": "cache/images/image-to-video/livewallpaper_wan22_14b_i2v_low_model_0_1_e26.mp4",
-      "downloads": 386,
+      "downloads": 387,
       "likes": 18,
       "license": "Apache License 2.0",
       "tags_cn": [
@@ -248,7 +266,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 301,
+      "downloads": 321,
       "likes": 1,
       "license": "other",
       "tags_cn": [],
@@ -272,7 +290,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 287,
+      "downloads": 295,
       "likes": 0,
       "license": "other",
       "tags_cn": [],
@@ -296,11 +314,19 @@
       "user_profile": "https://modelscope.cn/profile/1228295",
       "cover_url": "https://resources.modelscope.cn/cover-images/86732401-2848-42d3-9776-efa8e4b79d5d.jpeg",
       "cover_local": "cache/images/image-to-video/LTX-2.3-22b-LoRA-Cinemagraph.jpeg",
-      "downloads": 252,
+      "downloads": 262,
       "likes": 0,
       "license": "other",
-      "tags_cn": [],
-      "tags_en": [],
+      "tags_cn": [
+        "写实摄影",
+        "人物加强",
+        "男生"
+      ],
+      "tags_en": [
+        "Photography",
+        "Character Enhancement",
+        "Man"
+      ],
       "base_models": [
         "Lightricks/LTX-2.3"
       ],
@@ -320,7 +346,7 @@
       "user_profile": "https://modelscope.cn/profile/1631750",
       "cover_url": "https://resources.modelscope.cn/cover-images/efc63bbc-3357-4946-953b-00c4be8e7363.gif",
       "cover_local": "cache/images/image-to-video/Wan2.1-Fight-LoRA.gif",
-      "downloads": 251,
+      "downloads": 256,
       "likes": 0,
       "license": "apache-2.0",
       "tags_cn": [],
@@ -345,7 +371,7 @@
       "user_profile": null,
       "cover_url": null,
       "cover_local": null,
-      "downloads": 235,
+      "downloads": 236,
       "likes": 0,
       "license": "other",
       "tags_cn": [],
@@ -369,7 +395,7 @@
       "user_profile": "https://modelscope.cn/profile/76061",
       "cover_url": "https://resources.modelscope.cn/cover-images/7a1bb479-72eb-410f-b126-e7e06ddbaa28.png",
       "cover_local": "cache/images/image-to-video/Wan2.1-Divine-Power-LoRA.png",
-      "downloads": 226,
+      "downloads": 236,
       "likes": 0,
       "license": "apache-2.0",
       "tags_cn": [
@@ -400,7 +426,7 @@
       "user_profile": "https://modelscope.cn/profile/76061",
       "cover_url": "https://resources.modelscope.cn/cover-images/8a892860-ef11-416c-9cc3-4e7f96aa1bf6.jpeg",
       "cover_local": "cache/images/image-to-video/Wan2.1-Mecha-LoRA.jpeg",
-      "downloads": 198,
+      "downloads": 209,
       "likes": 0,
       "license": "apache-2.0",
       "tags_cn": [
@@ -422,6 +448,30 @@
       "modelscope_url": "https://modelscope.cn/AI-ModelScope/Wan2.1-Mecha-LoRA?revision=20260617070858"
     },
     {
+      "id": "lovis93/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V",
+      "title_cn": "lovis93/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V",
+      "title_en": "Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V",
+      "author": "systemd",
+      "avatar": "https://resources.modelscope.cn/avatar/organization-default-avatar.png",
+      "user_name": "lovis93",
+      "user_profile": "https://modelscope.cn/profile/1848168",
+      "cover_url": "https://resources.modelscope.cn/cover-images/637bcedf-6169-4906-a76b-29b54875c78a.png",
+      "cover_local": "cache/images/image-to-video/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V.png",
+      "downloads": 181,
+      "likes": 1,
+      "license": "apache-2.0",
+      "tags_cn": [],
+      "tags_en": [],
+      "base_models": [
+        "Wan-AI/Wan2.1-I2V-14B-720P"
+      ],
+      "stable_diffusion_version": "WAN_VIDEO_2_2_I2V_A_14_B",
+      "trigger_words": null,
+      "vision_foundation": "WAN_VIDEO_2_2_I2V_A_14_B",
+      "updated_at": "2026-06-16T15:52:40Z",
+      "modelscope_url": "https://modelscope.cn/lovis93/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V?revision=20260616235230"
+    },
+    {
       "id": "valiantcat/Wan2.1-Mecha-LoRA",
       "title_cn": "valiantcat/Wan2.1-Mecha-LoRA",
       "title_en": "Wan2.1-Mecha-LoRA",
@@ -431,7 +481,7 @@
       "user_profile": "https://modelscope.cn/profile/1631750",
       "cover_url": "https://resources.modelscope.cn/cover-images/d5500c79-3eca-4bb7-a962-be0e9e4dedb1.jpeg",
       "cover_local": "cache/images/image-to-video/Wan2.1-Mecha-LoRA.jpeg",
-      "downloads": 177,
+      "downloads": 180,
       "likes": 0,
       "license": "apache-2.0",
       "tags_cn": [
@@ -453,30 +503,6 @@
       "modelscope_url": "https://modelscope.cn/valiantcat/Wan2.1-Mecha-LoRA?revision=20260617041254"
     },
     {
-      "id": "lovis93/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V",
-      "title_cn": "lovis93/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V",
-      "title_en": "Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V",
-      "author": "systemd",
-      "avatar": "https://resources.modelscope.cn/avatar/organization-default-avatar.png",
-      "user_name": "lovis93",
-      "user_profile": "https://modelscope.cn/profile/1848168",
-      "cover_url": "https://resources.modelscope.cn/cover-images/637bcedf-6169-4906-a76b-29b54875c78a.png",
-      "cover_local": "cache/images/image-to-video/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V.png",
-      "downloads": 176,
-      "likes": 1,
-      "license": "apache-2.0",
-      "tags_cn": [],
-      "tags_en": [],
-      "base_models": [
-        "Wan-AI/Wan2.1-I2V-14B-720P"
-      ],
-      "stable_diffusion_version": "WAN_VIDEO_2_2_I2V_A_14_B",
-      "trigger_words": null,
-      "vision_foundation": "WAN_VIDEO_2_2_I2V_A_14_B",
-      "updated_at": "2026-06-16T15:52:40Z",
-      "modelscope_url": "https://modelscope.cn/lovis93/Motion-Lora-Camera-Push-In-Wan-14B-720p-I2V?revision=20260616235230"
-    },
-    {
       "id": "AI-ModelScope/LTX-2.3-Transition-LORA",
       "title_cn": "AI-ModelScope/LTX-2.3-Transition-LORA",
       "title_en": "LTX-2.3-Transition-LORA",
@@ -486,11 +512,17 @@
       "user_profile": "https://modelscope.cn/profile/76061",
       "cover_url": "https://resources.modelscope.cn/cover-images/5de9d7ec-39d3-4040-975a-cfa8c8a78a52.png",
       "cover_local": "cache/images/image-to-video/LTX-2.3-Transition-LORA.png",
-      "downloads": 152,
+      "downloads": 158,
       "likes": 0,
       "license": "apache-2.0",
-      "tags_cn": [],
-      "tags_en": [],
+      "tags_cn": [
+        "logo图标",
+        "扁平抽象"
+      ],
+      "tags_en": [
+        "Logo",
+        "Flat Abstraction"
+      ],
       "base_models": [
         "Lightricks/LTX-2.3"
       ],

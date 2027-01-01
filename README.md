@@ -798,6 +798,8 @@ This repository provides a small pipeline and a read-only Gradio UI that builds 
 
 
 
+
+
 ## 📊 Daily Statistics
 
 ![Daily Stats](docs/daily_stats.png)
@@ -809,9 +811,9 @@ This repository provides a small pipeline and a read-only Gradio UI that builds 
 
 | # | Cover | Model | Author | Downloads | Likes |
 | --- | --- | --- | --- | --- | --- |
-| 1 | ![qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://resources.modelscope.cn/cover-images/2017d99c-99a0-4946-bdfe-99efec57f923.jpg) | [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://modelscope.cn/LAAASSS/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors?revision=20260820113805) | LAAASSS | 188,583 | 123 |
-| 2 | ![krea2-Cc-TM-GreatFigure](https://resources.modelscope.cn/cover-images/25b1873e-d709-427d-879c-0d614a1b8e04.png) | [krea2-Cc-TM-GreatFigure](https://modelscope.cn/yan303145427/krea2-Cc-TM-GreatFigure?revision=20260716203342) | yan303145427 | 11,948 | 563 |
-| 3 | ![krea2-Cc-MJ-FilterStyle](https://resources.modelscope.cn/cover-images/a96ea282-4f91-4ac9-83f6-ec7cec9f29e6.png) | [krea2-Cc-MJ-FilterStyle](https://modelscope.cn/yan303145427/krea2-Cc-MJ-FilterStyle?revision=20260707125032) | yan303145427 | 7,561 | 270 |
+| 1 | ![qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://resources.modelscope.cn/cover-images/2017d99c-99a0-4946-bdfe-99efec57f923.jpg) | [qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors](https://modelscope.cn/LAAASSS/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors?revision=20260820113805) | LAAASSS | 190,706 | 125 |
+| 2 | ![krea2-Cc-TM-GreatFigure](https://resources.modelscope.cn/cover-images/25b1873e-d709-427d-879c-0d614a1b8e04.png) | [krea2-Cc-TM-GreatFigure](https://modelscope.cn/yan303145427/krea2-Cc-TM-GreatFigure?revision=20260716203342) | yan303145427 | 12,042 | 567 |
+| 3 | ![krea2-Cc-MJ-FilterStyle](https://resources.modelscope.cn/cover-images/a96ea282-4f91-4ac9-83f6-ec7cec9f29e6.png) | [krea2-Cc-MJ-FilterStyle](https://modelscope.cn/yan303145427/krea2-Cc-MJ-FilterStyle?revision=20260707125032) | yan303145427 | 7,649 | 275 |
 
 
 ## Quick start
